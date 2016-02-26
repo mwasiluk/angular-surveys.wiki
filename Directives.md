@@ -35,6 +35,7 @@ Available methods:
 * reset()
 
 # mwFormViewer directive
+Attributes:
 * formData - object with form definition (required)
 * responseData - object with response data (required)
 * onSubmit - form submit callback, has to return promise (required)
