@@ -13,7 +13,7 @@ Array of strings. Used to specify available question types.
 
 All possible values:
 
-    ['text', 'textarea', 'radio', 'checkbox', 'grid', 'priority', 'division', 'number', 'date', 'time', 'datetime', 'email', 'range', 'url']
+    ['text', 'textarea', 'radio', 'checkbox', 'grid', 'priority', 'division', 'number', 'date', 'time', 'email', 'range', 'url']
 
 ## onImageSelection
 Simple example:
