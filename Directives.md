@@ -12,12 +12,12 @@ Available attributes:
 Array of strings. Used to specify available question types.
 
 All possible values:
-
-    ['text', 'textarea', 'radio', 'checkbox', 'grid', 'priority', 'division', 'number', 'date', 'time', 'email', 'range', 'url']
-
+```javascript
+   options = {questionTypes:  ['text', 'textarea', 'radio', 'checkbox', 'grid', 'priority', 'division', 'number', 'date', 'time', 'email', 'range', 'url']}
+```
 ## onImageSelection
 Simple example:
-
+```javascript
     options.onImageSelection = function (){
             var d = $q.defer();
             var src = prompt("Please enter image src");
@@ -29,7 +29,7 @@ Simple example:
 
             return d.promise;
         };
-
+```
 ## api
 Available methods:
 * reset()
