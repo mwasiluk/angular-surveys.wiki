@@ -28,14 +28,14 @@ example:
    };
    options = {elementButtons:   [{title: 'My title tooltip', icon: 'fa fa-database', text: '', callback: ctrl.callback, filter: ctrl.filter}]}
 ```
-### additionalSelects 
+### customQuestionSelects 
 Array of objects. Used to specify available selects under question type. It can be used as a category, etc. 
 
 All possible values:
 ```javascript
-   options = {additionalSelects:  [
-               {key:"category", label: 'Category', selects: [{key:"1", label:"Uno"},{key:"2", label:"dos"},{key:"3", label:"tres"},{key:"4", label:"4"}] },
-               {key:"category2", label: 'Category2', selects: [{key:"1", label:"Uno"},{key:"2", label:"dos"},{key:"3", label:"tres"},{key:"4", label:"4"}]}
+   options = {customQuestionSelects:  [
+               {key:"category", label: 'Category', options: [{key:"1", label:"Uno"},{key:"2", label:"dos"},{key:"3", label:"tres"},{key:"4", label:"4"}] },
+               {key:"category2", label: 'Category2', options: [{key:"1", label:"Uno"},{key:"2", label:"dos"},{key:"3", label:"tres"},{key:"4", label:"4"}]}
            ]}
 ```
 key is located in element.question[key].
