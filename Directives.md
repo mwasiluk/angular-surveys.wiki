@@ -15,6 +15,13 @@ All possible values:
 ```javascript
    options = {questionTypes:  ['text', 'textarea', 'radio', 'checkbox', 'grid', 'priority', 'division', 'number', 'date', 'time', 'email', 'range', 'url']}
 ```
+### elementTypes 
+Array of strings. Used to specify available element types.
+
+All possible values:
+```javascript
+   options = {elementTypes:  ['question', 'image', 'paragraph']}
+```
 ### elementButtons 
 Array of objects. Used to specify buttons located on the top right, with the possibility of callback (click event) on the element. and filter to show or hide.
 
@@ -58,6 +65,27 @@ Simple example:
 ## api
 Available methods:
 * reset()
+
+## Events 
+Happen while you are designing. Allows you to control the navigation and add new pages for the form.
+
+* mwForm.pageEvents.pageRemoved
+* mwForm.pageEvents.pageMoved
+* mwForm.pageEvents.pageAdded
+* mwForm.pageEvents.pageNameChanged
+* mwForm.pageEvents.pageCurrentChanged
+
+example:
+```javascript
+   $scope.$on("mwForm.pageEvents.pageCurrentChanged", function (e, data) {
+            $scope.sectionIndex = data.index;
+        });
+```
+* mwForm.pageEvents.changePage: Change the current page. 
+example:
+```javascript
+  $rootScope.$broadcast('mwForm.pageEvents.changePage', {page: page});
+```
 
 # mwFormViewer directive
 Attributes:
